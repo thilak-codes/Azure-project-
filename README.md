@@ -1,6 +1,8 @@
 # Microsoft Certified: Azure AI Fundamentals
-
-\<p align="center">   \<img src="[https://img.shields.io/badge/Microsoft-Certified-blue?style=for-the-badge&logo=microsoft](https://img.shields.io/badge/Microsoft-Certified-blue?style=for-the-badge\&logo=microsoft)" />   \<img src="[https://img.shields.io/badge/Azure-AI%20Fundamentals-0078D4?style=for-the-badge&logo=microsoftazure](https://img.shields.io/badge/Azure-AI%20Fundamentals-0078D4?style=for-the-badge\&logo=microsoftazure)" /> \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Microsoft-Certified-blue?style=for-the-badge&logo=microsoft" />
+  <img src="https://img.shields.io/badge/Azure-AI%20Fundamentals-0078D4?style=for-the-badge&logo=microsoftazure" />
+</p>
 
 ## 🏆 Certification
 
