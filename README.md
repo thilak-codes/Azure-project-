@@ -22,6 +22,8 @@ This certification demonstrates foundational knowledge of Artificial Intelligenc
 ## 📂 Certificate
 
 [Microsoft-azure.pdf](https://github.com/user-attachments/files/35750474/Microsoft-azure.pdf)
+<img width="1531" height="922" alt="Screenshot 2026-12-05 115213" src="https://github.com/user-attachments/assets/4f665342-3bea-478a-ad1b-92ee2a41c71c" />
+
 
 ## 🎯 Skills & Knowledge
 
